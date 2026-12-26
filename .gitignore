@@ -1,29 +1,18 @@
-# Virtual environments
-.venv/
-.venv2/
-venv/
 __pycache__/
-*.pyc
-
-# Environment variables
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
 .env
-*.env
-
-# IDE files
+.env.*
+!.env.example
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
 .idea/
 .vscode/
-
-# Logs
-*.log
-
-# OS files
+*.egg-info/
+dist/
+build/
 .DS_Store
-Thumbs.db
-
-# Python cache
-__pycache__/
-*.pyo
-*.pyd
-
-# FastAPI / local temp
-*.sqlite3
